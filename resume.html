@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设计师个人网站 - 个人履历</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="image/favicon.png" type="image/png">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo"><img src="image/logo.png" alt="Logo"> Portfolio</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="works.html">个人作品</a>
+                <a href="resume.html" class="active">个人履历</a>
+                <a href="contact.html">联系方式</a>
+            </div>
+            <div class="theme-toggle" id="themeToggle">
+                <span class="theme-icon light-icon"><i class="fas fa-sun"></i></span>
+                <span class="theme-icon dark-icon"><i class="fas fa-moon"></i></span>
+            </div>
+            <div class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="mobile-menu">
+            <a href="index.html">首页</a>
+            <a href="works.html">个人作品</a>
+            <a href="resume.html" class="active">个人履历</a>
+            <a href="contact.html">联系方式</a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>个人履历</h1>
+            <p>专业背景与职业发展历程</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="resume-container">
+            <div class="info-card">
+                <h3>基本信息</h3>
+                <div style="display: flex; align-items: center; gap: 24px;">
+                    <div class="about-avatar" style="width: 120px; height: 120px;">
+                        <img src="image/avatar.jpg" alt="个人头像">
+                    </div>
+                    <div>
+                        <h4 style="font-size: 22px; font-weight: 600; margin-bottom: 8px;">设计师姓名</h4>
+                        <p style="color: var(--text-medium); margin-bottom: 8px;">资深视觉设计师 / UI/UX设计师</p>
+                        <p style="color: var(--text-medium);">8年设计经验 | 品牌设计 | UI/UX | 包装设计</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>教育经历</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>视觉传达设计</h4>
+                        <span class="company">中央美术学院</span>
+                        <span class="date">2012 - 2016</span>
+                        <p>本科，主修视觉传达设计，专注于品牌设计与平面设计方向</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>交互设计</h4>
+                        <span class="company">清华大学</span>
+                        <span class="date">2016 - 2018</span>
+                        <p>硕士，主修交互设计，研究用户体验与界面设计</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>工作经历</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>资深设计师</h4>
+                        <span class="company">国际知名设计公司</span>
+                        <span class="date">2020 - 至今</span>
+                        <p>负责品牌设计、UI/UX设计项目，带领团队完成多个大型企业品牌升级项目，服务客户包括科技、金融、消费品等多个行业领域。</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>高级设计师</h4>
+                        <span class="company">知名互联网公司</span>
+                        <span class="date">2018 - 2020</span>
+                        <p>负责产品UI设计、用户体验优化，参与多个核心产品的设计工作，推动设计系统建设与规范制定。</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>设计师</h4>
+                        <span class="company">设计工作室</span>
+                        <span class="date">2016 - 2018</span>
+                        <p>参与各类设计项目，包括品牌设计、包装设计、活动视觉等，积累了丰富的实战经验。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>专业技能</h3>
+                <div class="skills-section">
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="95">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--primary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">95%</div>
+                        </div>
+                        <span class="skill-name">Adobe Photoshop</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="92">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--secondary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="20.096" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">92%</div>
+                        </div>
+                        <span class="skill-name">Adobe Illustrator</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="90">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--primary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="25.12" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">90%</div>
+                        </div>
+                        <span class="skill-name">Figma</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="88">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--secondary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="30.144" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">88%</div>
+                        </div>
+                        <span class="skill-name">Sketch</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="95">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--primary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">95%</div>
+                        </div>
+                        <span class="skill-name">品牌设计</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="90">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--secondary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="25.12" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">90%</div>
+                        </div>
+                        <span class="skill-name">UI/UX设计</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="85">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--primary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="37.68" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">85%</div>
+                        </div>
+                        <span class="skill-name">包装设计</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-pie" data-percent="88">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--secondary)" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="30.144" stroke-linecap="round"/>
+                            </svg>
+                            <div class="pie-center">88%</div>
+                        </div>
+                        <span class="skill-name">网页设计</span>
+                    </div>
+                </div>
+                <div style="margin-top: 32px;">
+                    <h4 style="font-size: 16px; font-weight: 600; margin-bottom: 16px; color: var(--text-dark);">技能标签</h4>
+                    <div class="skills-tags">
+                        <span class="skill-tag">品牌VI</span>
+                        <span class="skill-tag">Logo设计</span>
+                        <span class="skill-tag">UI设计</span>
+                        <span class="skill-tag">UX研究</span>
+                        <span class="skill-tag">包装设计</span>
+                        <span class="skill-tag">网页设计</span>
+                        <span class="skill-tag">插画设计</span>
+                        <span class="skill-tag">动效设计</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>荣誉奖项</h3>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-award"></i></div>
+                    <div class="award-info">
+                        <h4>红点设计奖</h4>
+                        <p>2023年品牌设计类别获奖</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="award-info">
+                        <h4>IF设计奖</h4>
+                        <p>2022年包装设计类别获奖</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fas fa-medal"></i></div>
+                    <div class="award-info">
+                        <h4>中国设计之星</h4>
+                        <p>2021年年度优秀设计师</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="works.html">个人作品</a></li>
+                        <li><a href="resume.html">个人履历</a></li>
+                        <li><a href="contact.html">联系方式</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>专业领域</h4>
+                    <ul>
+                        <li><a href="#">品牌设计</a></li>
+                        <li><a href="#">UI/UX设计</a></li>
+                        <li><a href="#">包装设计</a></li>
+                        <li><a href="#">网页设计</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>社交媒体</h4>
+                    <div class="social-links">
+                        <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+                        <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                        <a href="#" title="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2024 Designer Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
